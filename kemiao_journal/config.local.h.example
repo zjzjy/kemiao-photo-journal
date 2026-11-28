@@ -1,0 +1,5 @@
+#pragma once
+
+// 复制为 config.local.h 再填自己的；保持空则走离线模式（不校时、无手机网页）
+#define KM_WIFI_SSID "your-ssid"
+#define KM_WIFI_PASS "your-password"

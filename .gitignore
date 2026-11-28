@@ -1,0 +1,9 @@
+# 私人素材与成品，不进仓库
+assets/
+build_assets/
+vibe_images/
+*.mp4
+*.pptx
+
+# 本机 WiFi 凭据
+kemiao_journal/config.local.h
